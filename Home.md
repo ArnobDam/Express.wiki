@@ -7,11 +7,11 @@ Welcome to the Express wiki!
 Express is a POS System built upon efficiency, ease of access and sleek visuals. We created Express in order to upgrade existing restaurant owners’ technologies. Besides seamless checkout technology, user’s are also able to view data visualizations of their business’ sales. 
 
 ## Functionalities & MVPs:
- - User Authentication representing the business owner
- - CRUD Products, including a product listings index page grouped by categories
- - CRUD Cart as part of the checkout process
- - Data Visualization for the Cart Price
- - Analytics & Further Data Visualizations representing sales over time
+ - User Authentication
+ - CRUD Products
+ - CRUD Cart
+ - Ring Chart Data Visualization for the current order
+ - Order History
 
 ## Technologies: 
  - MERN Stack 
