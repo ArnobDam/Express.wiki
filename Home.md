@@ -4,7 +4,7 @@ Welcome to the Express wiki!
 
 ## Background and Overview:
 
-Express is a point-of-sale system built upon efficiency, ease of access and sleek visuals. We created Express in order to upgrade restaurant owners’ existing point-of-sale technologies. Users of our system are able to add, replace and delete food items and categories from their restaurant's catalog.  The checkout system we have implemented is smooth, intuitive, and seamless. Users are able to view a live data visualization depicting the current order. Users are also able to view the past order history.
+Express is a point-of-sale system built upon efficiency, ease of access and sleek visuals. We created Express in order to upgrade restaurant owners’ existing point-of-sale technologies. Users of our system are able to add, replace and delete food items and categories from their restaurant's catalog.  The checkout system we have implemented is smooth, intuitive, and seamless. Users are able to view a live data visualization depicting the current order. Users are also able to view the system's past order history.
 
 ## Functionalities & MVPs:
  - User Authentication
