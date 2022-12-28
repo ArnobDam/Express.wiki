@@ -39,7 +39,7 @@ Express is a POS System built upon efficiency, ease of access and sleek visuals.
  - Day 1 - Dec 18th
    - Whole team worked together to create project proposal and user authentication system - **All**
  - Day 2 - Dec 19th
-   - Data Modeling - All
+   - Data Modeling - **All**
    - Tested User Auth Backend and made sure models, controllers and routes were behaving properly - **Yong / Arnob**
    - Tested User Auth Frontend and investigated Nivo API Methods + Data Visualization options - **Kunju / Chazz**
    - Basic UI setup and User Auth styling using React and Javascript/HTML/CSS - **Kunju / Chazz**
