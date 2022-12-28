@@ -10,8 +10,8 @@ Express is a POS System built upon efficiency, ease of access and sleek visuals.
  - User Authentication
  - CRUD Products
  - CRUD Cart
- - Ring Chart Data Visualization for the current order
- - Order History
+ - Ring Chart Data Visualization (for the current order)
+ - Order History (upon completion of first order)
 
 ## Technologies: 
  - MERN Stack 
@@ -27,37 +27,38 @@ Express is a POS System built upon efficiency, ease of access and sleek visuals.
 
 ## Group Members & Work Breakdown:
  - **Arnob Dam** - Lead
-   - Heavily involved in the full-stack development of our system, using his expertise in all parts of the MERN Stack. Truly a team leader.
+   - Set day-to-day schedule for all team members and led team meetings. Contributed to both the front-end and back-end of the Express point-of-sale system.
  - **Chazz Lee** - Flex
    - Heavily involved in the full-stack development of our system, using his expertise in all parts of the MERN Stack. Truly a team player.
  - **Kunju Kim** - Front-end Master
-   - Headed front-end development of the UI /UX of our POS System via React, and heavily involved with styling the front-end with HTML / CSS
+   - Headed front-end development of the UI / UX of our POS System via React, and heavily contributed to styling the front-end via HTML / CSS
  - **Yong Kim** - Back-end Master
-   - Headed back-end development of our system via expertise in MongoDB and Express, and structured the MVC Framework
+   - Headed back-end development of our system via expertise in MongoDB and Express, and served as the team's Git Master as well.
 
 ## Day-by-day Schedule:
  - Day 1 - Dec 18th
-   - Whole team worked together to create project proposal and user authentication system MVP - All
+   - Whole team worked together to create project proposal and user authentication system - All
  - Day 2 - Dec 19th
    - Data Modeling - All
-   - Tested User Auth Backend and made sure models, controllers and routes were behaving properly - Arnob
-   - Tested User Auth Frontend and investigated Nivo API Methods + Data Visualization options - Chazz
-   - Basic UI setup and User Auth styling using React and Javascript/HTML/CSS - Kunju
-   - Created the models, routes and controllers for the CRUD Products MVP - Yong
+   - Tested User Auth Backend and made sure models, controllers and routes were behaving properly - Yong / Arnob
+   - Tested User Auth Frontend and investigated Nivo API Methods + Data Visualization options - Kunju / Chazz
+   - Basic UI setup and User Auth styling using React and Javascript/HTML/CSS - Kunju / Chazz
+   - Created the models, routes and controllers for the CRUD Products MVP - Yong / Arnob
  - Day 3 - Dec 20th
-   - Build skeleton React Site and CRUD Products frontend - Chazz / Kunju
+   - Build skeleton React Site and CRUD Products frontend - Kunju / Chazz
    - Tested CRUD products frontend functionality via React - Chazz
    - Styled CRUD products UI via HTML / CSS - Kunju
-   - Tested CRUD Products backend iva MongoDB and Express, started CRUD cart models, routes and controllers - Arnob / Yong
+   - Tested CRUD Products backend iva MongoDB and Express - Yong / Arnob
+   - Created CRUD cart models, routes and controllers - Yong / Arnob
  - Day 4 - Dec 21st
-   - Continue and complete Day 3 work - All
-   - Build CRUD Cart frontend - Chazz / Kunju
+   - Continued and completed Day 3 work - All
+   - Build CRUD Cart frontend - Kunju / Chazz
    - Tested CRUD Cart frontend functionality via React - Chazz
    - Styled CRUD cart UI via HTML / CSS - Kunju
-   - Started exploring and implementing drag and drop functionality connecting product listings page and cart, started implementing Nivo for cart price  data visualizer  - Arnob
+   - Researched and implemented Nivo for the current order ring chart / data visualizer  - Arnob
    - Tested CRUD cart backend, created backend for cart price data visualizer - Yong
  - Day 5 - Dec 22nd
-   - Tested and styled cart price data visualization - Chazz / Kunju
-   - Started backend for data analytics page - Arnob / Yong 
-   - Test and Style frontend for data analytics page - All
+   - Tested and styled order history frontend - Kunju / Chazz
+   - Cleaned up data visualizer and made it dynamic as items were added / removed from cart - Arnob
+   - Created and styled About Us section, tested flow of entire system, reported and fixed bugs - Yong 
 
